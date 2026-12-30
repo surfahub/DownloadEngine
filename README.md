@@ -2,6 +2,10 @@
 
 A small Swift 6 SDK-style concurrency lab: download a bounded batch with structured tasks, preserve input ordering, return typed per-item failures, and cancel without refilling the task group. No third-party dependency, background daemon, media access or real account credentials.
 
+## Continuous integration
+
+[Swift CI — successful first run](https://github.com/surfahub/DownloadEngine/actions/runs/52795009921) verifies the Swift build, unit tests, synthetic demo and real URLSession loopback checks on a standard macOS 26 GitHub-hosted runner. The workflow is read-only, pins checkout and specifies Xcode 26.6; it runs on relevant source changes and pull requests to main. This is not an iOS device or distribution build.
+
 ## Run it
 
 macOS 14+, Swift 6.2+ (verified Apple Swift 6.4 / macOS 27.3 arm64).

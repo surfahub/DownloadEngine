@@ -34,3 +34,7 @@ Executed using `DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer`, `nice
 The actual loopback checks exercise a successful payload, non-2xx status, MIME mismatch, over-limit declared Content-Length, missing Content-Length with over-limit streamed data, refused redirects, and exact-cap success.
 
 No external endpoint, user files, background transfers, TLS integration, live HTTP cancellation, timeouts, or physical-device testing was exercised. Structured test cleanup verifies active children drain; loopback fixture cleanup uses shutdown, join, and socket close. The adapter's per-request URLSession is invalidated on exit; network-level cancellation/connection teardown was not separately instrumented.
+
+## GitHub Actions — December 30, 2026
+
+[Swift CI #1](https://github.com/surfahub/DownloadEngine/actions/runs/52795009921) succeeded for exact main commit `e35b3dc991ac58b3f2d5ea245565ec52501c765d`. The hosted job reports successful checkout, toolchain reporting, build, unit tests, synthetic demo and real URLSession loopback checks. The workflow selects the standard macOS 26 runner and Xcode 26.6; checkout is pinned to v7.0.1's full commit and uses no persisted credentials or secret configuration. Ten-minute job timeout; no deployment, signing or device test. This is a workflow result for that commit, not a claim about other repositories or platforms.
